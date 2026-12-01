@@ -1,0 +1,5 @@
+-Extension metódus: típus kibővítése, pl string vagy int: "alma".split(";"); 19.IsPrim();
+Új osztály: C# mappa jobb klikk, add, class, nev.cs
+internal helyett a class: public static class OsztályNév lesz...
+Benne a metódus: public static int SzavakSzama(this string s)
+
