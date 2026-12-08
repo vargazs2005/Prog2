@@ -1,1 +1,1 @@
-a
+parancssori argumentum beállítása: mesedélután jobb klikk, properties, debug, general, open debug lunch profile, első opció command line agruments
